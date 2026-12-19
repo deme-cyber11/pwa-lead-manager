@@ -1,114 +1,13 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-  <meta name="theme-color" content="#0f172a">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <title>Lead Manager</title>
-  <link rel="manifest" href="manifest.json">
-  <link rel="icon" href="icons/icon-192.png">
-  <link rel="apple-touch-icon" href="icons/icon-192.png">
-  <link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-  <!-- Auth Screen -->
-  <div id="auth-screen" class="screen active">
-    <div class="auth-container">
-      <h1>🏠 Lead Manager</h1>
-      <p>Enter your PIN to continue</p>
-      <input type="password" id="pin-input" maxlength="6" placeholder="••••••" inputmode="numeric" autocomplete="off">
-      <button id="pin-submit" class="btn-primary">Unlock</button>
-      <p id="auth-error" class="error hidden">Invalid PIN</p>
-    </div>
-  </div>
-
-  <!-- Main App -->
-  <div id="app-screen" class="screen">
-    <!-- Header -->
-    <header id="app-header">
-      <h1 id="current-biz-name">Lead Manager</h1>
-      <div class="header-actions">
-        <button id="btn-refresh" class="icon-btn" title="Refresh">↻</button>
-        <button id="btn-stats" class="icon-btn" title="Portfolio Stats">📊</button>
-        <button id="btn-notifications" class="icon-btn" title="Notifications">🔔</button>
-        <button id="btn-logout" class="icon-btn" title="Logout">🔒</button>
-      </div>
-    </header>
-
-    <!-- Site Search / Jump -->
-    <div id="site-search-bar">
-      <input type="text" id="site-search" placeholder="🔍 Jump to site…" autocomplete="off" autocorrect="off" spellcheck="false">
-      <button id="site-search-clear" class="hidden">✕</button>
-    </div>
-
-    <!-- Business Tabs -->
-    <nav id="biz-tabs"></nav>
-
-    <!-- Content Area -->
-    <main id="content">
-      <div id="loading" class="hidden">
-        <div class="spinner"></div>
-      </div>
-
-      <!-- Spam indicator -->
-      <div id="spam-badge" class="spam-badge hidden"></div>
-
-      <!-- Conversation List -->
-      <div id="conversation-list"></div>
-
-      <!-- Conversation Detail (hidden by default) -->
-      <div id="conversation-detail" class="hidden">
-        <div id="detail-header">
-          <button id="btn-back" class="icon-btn">←</button>
-          <span id="detail-contact"></span>
-          <button id="btn-call" class="icon-btn" title="Call">📞</button>
-        </div>
-        <div id="messages-container"></div>
-        <div id="compose-bar">
-          <input type="text" id="msg-input" placeholder="Type a message…" autocomplete="off">
-          <button id="btn-send" class="btn-primary">Send</button>
-        </div>
-      </div>
-    </main>
-  </div>
-
-  <!-- Stats Overlay -->
-  <div id="stats-overlay" class="modal hidden">
-    <div class="stats-panel">
-      <div class="stats-header">
-        <h2>Portfolio Stats</h2>
-        <div class="stats-header-actions">
-          <button id="stats-refresh" class="icon-btn" title="Refresh">↻</button>
-          <button id="stats-close" class="icon-btn" title="Close">✕</button>
-        </div>
-      </div>
-      <div id="stats-summary" class="stats-summary"></div>
-      <div id="stats-grid" class="stats-grid">
-        <div class="spinner"></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Toast -->
-  <div id="toast" class="hidden"></div>
-
-  <!-- Call Modal -->
-  <div id="call-modal" class="modal hidden">
-    <div class="modal-content">
-      <h3>Call Customer</h3>
-      <p id="call-modal-info"></p>
-      <p class="small">Twilio will call your phone first, then connect you to the customer. Business caller ID will be shown.</p>
-      <div class="modal-actions">
-        <button id="call-cancel" class="btn-secondary">Cancel</button>
-        <button id="call-confirm" class="btn-primary">Call Now</button>
-      </div>
-    </div>
-  </div>
-
-  <script src="js/twilio.js"></script>
-  <script src="js/push.js"></script>
-  <script src="js/app.js"></script>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lead Manager</title>
+<meta http-equiv="refresh" content="0; url=https://pwa-lead-manager.irontigerdigital.workers.dev/">
+<link rel="manifest" href="manifest.json">
+<style>body{background:#0f172a;color:#e2e8f0;font:16px -apple-system,system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center;padding:20px}a{color:#60a5fa}</style>
+<script>
+  // This old copy (GitHub Pages) sent PIN 7111, which the API rejects, so every list came back empty and
+  // calls failed (2026-12-19). The live app is on workers.dev; go there.
+  location.replace('https://pwa-lead-manager.irontigerdigital.workers.dev/');
+</script>
+</head><body><p>Lead Manager moved. <a href="https://pwa-lead-manager.irontigerdigital.workers.dev/">Open the current app</a></p></body></html>
